@@ -1,0 +1,25 @@
+Experiment: pytorch_scaled
+Backend: pytorch
+Architecture: deep
+Preprocessing: scaled
+Best validation epoch: 300
+
+Configuration:
+- random_seed: 42
+- split_ratio: train=0.60,val=0.20,test=0.20
+- learning_rate: 0.01
+- epochs: 300
+- batch_size: 16
+- weight_decay: 0.0001
+
+Test Metrics:
+- loss: 0.0629
+- accuracy: 0.9722
+- precision_macro: 0.9778
+- recall_macro: 0.9667
+- f1_macro: 0.9710
+
+Confusion Matrix:
+12 0 0
+0 14 0
+0 1 9
